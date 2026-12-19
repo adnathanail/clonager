@@ -15,9 +15,9 @@ runs:
         # Homebrew's gitbutler cask (Casks/g/gitbutler.rb), and the Linux
         # `but` is in the same release folder. update-gitbutler.yml bumps
         # all three.
-        GITBUTLER_VERSION: 0.23.4-3353
-        GITBUTLER_MACOS_SHA256: fe4e645173a72344ab2a3d709696073b37d239d29569635cb3f3cc6df24ee330
-        GITBUTLER_LINUX_SHA256: e7a84eb2bc67fcd42bbd607d9442dbfc698e5b3af43c0a65efdf5168dca9d4ff
+        GITBUTLER_VERSION: 0.23.6-3406
+        GITBUTLER_MACOS_SHA256: 956921788189c37c481936bfff6f0e2a32078d63d06acef26622a129ed77c1a0
+        GITBUTLER_LINUX_SHA256: 68d1529e04b934db0f82bba18ce04049d9f07241abf9e2d17efebb6684589659
       run: |
         release="https://releases.gitbutler.com/releases/release/$GITBUTLER_VERSION"
         mkdir -p "$RUNNER_TEMP/bin"
